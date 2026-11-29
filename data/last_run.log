@@ -1,4 +1,2 @@
-2026-11-29 17:05:00Z net-err TimeoutError https://api.rugcheck.xyz/v1/tokens/DfJiZgqHebN7zD9wtJ7kqmVdNeLJUCKEoh9pnrqDpump/report/sum
-2026-11-29 17:05:14Z http 400 https://api.rugcheck.xyz/v1/tokens/28GQ3Mg66RGTA47jVvukvdfhKXgrYJ7rRF4zoNhipump/report/sum
-2026-11-29 17:05:23Z http 400 https://api.rugcheck.xyz/v1/tokens/2woXqTQ8GwzwRvheTKYpuJGHFfufxNm4sPDSg6UWyfoX/report/sum
-2026-11-29 17:05:31Z http 400 https://api.rugcheck.xyz/v1/tokens/BeE2fepAq5JrovCruxGXQd5aHfbPFtk1JKS4a1M9pump/report/sum
+2026-11-29 17:20:02Z http 400 https://api.rugcheck.xyz/v1/tokens/28GQ3Mg66RGTA47jVvukvdfhKXgrYJ7rRF4zoNhipump/report/sum
+2026-11-29 17:20:20Z net-err TimeoutError https://api.rugcheck.xyz/v1/tokens/Ht6NzHQ2fhsbV8DFBEGuQcWRoTroNcuLrhY8JdNU4wvw/report/sum
