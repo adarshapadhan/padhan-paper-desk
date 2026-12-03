@@ -1,0 +1,6 @@
+2026-12-03 01:18:53Z net-err TimeoutError https://api.geckoterminal.com/api/v2/networks/solana/trending_pools?page=1
+2026-12-03 01:21:02Z net-err TimeoutError https://api.geckoterminal.com/api/v2/networks/solana/new_pools?page=1
+2026-12-03 01:21:18Z net-err TimeoutError https://api.geckoterminal.com/api/v2/networks/solana/new_pools?page=1
+2026-12-03 01:21:35Z net-err TimeoutError https://api.geckoterminal.com/api/v2/networks/solana/new_pools?page=1
+2026-12-03 01:22:08Z net-err TimeoutError https://api.geckoterminal.com/api/v2/networks/solana/new_pools?page=1
+2026-12-03 01:23:23Z net-err TimeoutError https://api.geckoterminal.com/api/v2/networks/solana/trending_pools?page=1
