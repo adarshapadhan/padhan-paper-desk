@@ -30,24 +30,24 @@
  },
  "cooldown": {},
  "stats": {
-  "scans": 81028,
-  "candidates_seen": 6751355,
+  "scans": 81043,
+  "candidates_seen": 6752534,
   "rejections": {
-   "dex": 2523061,
-   "liq_low": 1707680,
-   "odd_quote": 704162,
-   "too_old": 1054544,
-   "too_new": 50590,
+   "dex": 2523456,
+   "liq_low": 1707994,
+   "odd_quote": 704255,
+   "too_old": 1054753,
+   "too_new": 50599,
    "rug_danger": 30983,
    "fdv_liq_thin": 28634,
    "fdv_low": 3420,
    "titan_daily_loss_stop": 15394,
    "lp_unlocked": 44169,
-   "liq_high": 32625,
+   "liq_high": 32627,
    "titan_max_positions": 100,
    "no_price": 79,
    "rugcheck_unavailable": 19993,
-   "titan_too_small": 40907
+   "titan_too_small": 40918
   }
  },
  "last_prices": {}
