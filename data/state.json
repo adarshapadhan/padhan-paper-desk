@@ -30,11 +30,11 @@
  },
  "cooldown": {},
  "stats": {
-  "scans": 86778,
-  "candidates_seen": 7194877,
+  "scans": 86782,
+  "candidates_seen": 7194937,
   "rejections": {
-   "dex": 2680272,
-   "liq_low": 1849135,
+   "dex": 2680301,
+   "liq_low": 1849162,
    "odd_quote": 731710,
    "too_old": 1130102,
    "too_new": 53414,
