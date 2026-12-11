@@ -1,7 +1,7 @@
 # Padhan Paper Desk — live scorecard
 
 > **Paper trading only.** No wallet, no keys, no real money. Every trade is simulated on live Solana prices
-> with realistic fees, slippage and rug-pull losses. Updated 2026-12-11 21:02 UTC · day 63.5
+> with realistic fees, slippage and rug-pull losses. Updated 2026-12-11 21:17 UTC · day 63.5
 
 ## Verdict: **DO NOT INVEST — failed: profit, pf, dd, edge, luck**
 
@@ -29,8 +29,8 @@
 | Rug / liquidity-pull exits | 24 | 13 |
 | Open positions now | 0 | 0 |
 
-Tokens screened: **7,414,119** across 89,630 scans. Top reasons the safety agent (LUNA) said no:
-dex (2,759,603), liq_low (1,910,182), too_old (1,167,613), odd_quote (757,004), too_new (54,431), titan_too_small (47,374), lp_unlocked (45,480), rug_danger (34,066)
+Tokens screened: **7,415,226** across 89,645 scans. Top reasons the safety agent (LUNA) said no:
+dex (2,759,992), liq_low (1,910,567), too_old (1,167,794), odd_quote (757,110), too_new (54,435), titan_too_small (47,384), lp_unlocked (45,480), rug_danger (34,066)
 
 ## How it works
 Six agents, one job each — **RADAR** finds new tokens · **LUNA** blocks unsafe ones (liquidity, age, RugCheck: mint/freeze
