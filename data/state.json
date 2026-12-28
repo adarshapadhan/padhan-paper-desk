@@ -7,7 +7,7 @@
    "positions": {},
    "realized": -914.1585965175814,
    "fees_est": 0.0,
-   "day": "2026-12-27",
+   "day": "2026-12-28",
    "day_start_equity": 85.84140348241797,
    "halted_day": "2026-10-29",
    "trades": 388,
@@ -20,7 +20,7 @@
    "positions": {},
    "realized": -508.2068722024376,
    "fees_est": 0.0,
-   "day": "2026-12-27",
+   "day": "2026-12-28",
    "day_start_equity": 491.79312779756145,
    "halted_day": "",
    "trades": 224,
@@ -30,16 +30,16 @@
  },
  "cooldown": {},
  "stats": {
-  "scans": 112532,
-  "candidates_seen": 9110149,
+  "scans": 112547,
+  "candidates_seen": 9111143,
   "rejections": {
-   "dex": 3315037,
-   "liq_low": 2462132,
-   "odd_quote": 916829,
-   "too_old": 1439064,
-   "too_new": 63607,
-   "rug_danger": 46365,
-   "fdv_liq_thin": 33284,
+   "dex": 3315326,
+   "liq_low": 2462415,
+   "odd_quote": 916950,
+   "too_old": 1439229,
+   "too_new": 63611,
+   "rug_danger": 46373,
+   "fdv_liq_thin": 33288,
    "fdv_low": 3857,
    "titan_daily_loss_stop": 15394,
    "lp_unlocked": 53919,
@@ -47,7 +47,7 @@
    "titan_max_positions": 100,
    "no_price": 114,
    "rugcheck_unavailable": 20390,
-   "titan_too_small": 61334
+   "titan_too_small": 61348
   }
  },
  "last_prices": {}
